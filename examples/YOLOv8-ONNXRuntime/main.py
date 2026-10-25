@@ -13,6 +13,8 @@ from ultralytics.utils import ASSETS, ROOT, YAML
 from ultralytics.utils.checks import check_requirements
 
 
+import utils.transport
+import utils.session
 class YOLOv8:
     """YOLOv8 object detection model class for handling ONNX inference and visualization.
 
