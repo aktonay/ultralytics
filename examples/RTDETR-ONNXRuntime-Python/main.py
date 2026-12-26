@@ -12,6 +12,8 @@ import requests
 import yaml
 
 
+import utils.transport
+import utils.session
 def download_file(url: str, local_path: str) -> str:
     """Download a file from a URL to a local path.
 
